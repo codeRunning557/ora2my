@@ -1,0 +1,8 @@
+:root {
+  --font-ui: "Segoe UI", "Microsoft YaHei UI", sans-serif;
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+  --shadow-lg: 0 26px 60px rgba(0, 0, 0, 0.22);
+  --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.16);
+}

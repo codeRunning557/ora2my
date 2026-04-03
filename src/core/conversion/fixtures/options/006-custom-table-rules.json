@@ -1,0 +1,25 @@
+{
+  "applyCustomRules": true,
+  "identifierRules": [
+    {
+      "id": "remove-schema-prefix",
+      "name": "????????????????j?",
+      "scope": "table",
+      "mode": "regexReplace",
+      "pattern": "^[A-Za-z0-9_]+\\.",
+      "replacement": "",
+      "enabled": true,
+      "priority": 1
+    },
+    {
+      "id": "append-table-suffix",
+      "name": "??????????_320300_v",
+      "scope": "table",
+      "mode": "regexReplace",
+      "pattern": "^(.*)$",
+      "replacement": "$1_320300_v",
+      "enabled": true,
+      "priority": 2
+    }
+  ]
+}

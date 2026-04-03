@@ -1,0 +1,15 @@
+{
+  "applyCustomRules": true,
+  "identifierRules": [
+    {
+      "id": "replace-rownum-snippet",
+      "name": "???? SQL ?? ROWNUM ???",
+      "scope": "sql",
+      "mode": "regexReplace",
+      "pattern": "AND\\s+ROWNUM\\s*<\\s*2",
+      "replacement": "AND ROWNUM < 4",
+      "enabled": true,
+      "priority": 1
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-electron
+dist-app
+release
+*.log
+Thumbs.db
+.DS_Store

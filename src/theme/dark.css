@@ -1,0 +1,14 @@
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #09111d;
+  --panel: rgba(9, 17, 31, 0.84);
+  --panel-strong: #0e182a;
+  --panel-muted: #121f36;
+  --border: rgba(255, 255, 255, 0.1);
+  --text: #f4f7fb;
+  --text-soft: rgba(244, 247, 251, 0.72);
+  --primary: #60a5fa;
+  --primary-strong: #8bc4ff;
+  --danger: #fb7185;
+}

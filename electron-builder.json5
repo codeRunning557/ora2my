@@ -1,0 +1,44 @@
+{
+  appId: "com.openai.ora2my",
+  productName: "Ora2My",
+  compression: "maximum",
+  npmRebuild: false,
+  buildDependenciesFromSource: false,
+  directories: {
+    output: "release",
+    buildResources: "build"
+  },
+  files: [
+    "dist/**/*",
+    "dist-electron/**/*",
+    "package.json"
+  ],
+  extraMetadata: {
+    main: "dist-electron/electron/main/index.js"
+  },
+  afterPack: "scripts/afterPack.mjs",
+  asar: true,
+  win: {
+    signAndEditExecutable: false,
+    target: [
+      {
+        target: "nsis",
+        arch: ["x64"]
+      },
+      {
+        target: "zip",
+        arch: ["x64"]
+      }
+    ],
+    executableName: "Ora2My",
+    icon: "build/icon.ico"
+  },
+  nsis: {
+    oneClick: false,
+    allowToChangeInstallationDirectory: true,
+    createDesktopShortcut: true,
+    createStartMenuShortcut: true,
+    installerSidebar: "build/installer-sidebar.bmp",
+    uninstallerSidebar: "build/installer-sidebar.bmp"
+  }
+}

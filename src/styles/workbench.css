@@ -1,0 +1,130 @@
+.workbench-panel {
+  padding: 18px;
+  display: grid;
+  gap: 16px;
+}
+
+.toolbar,
+.toolbar-group,
+.status-bar {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.toolbar {
+  justify-content: space-between;
+}
+
+.editor-grid,
+.diagnostic-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.editor-pane,
+.diagnostic-panel {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--panel-strong);
+  overflow: hidden;
+  min-height: 280px;
+}
+
+.editor-pane {
+  display: grid;
+  grid-template-rows: auto minmax(420px, 1fr);
+}
+
+.editor-surface {
+  min-height: 420px;
+}
+
+.editor-placeholder {
+  height: 100%;
+  min-height: 420px;
+  padding: 18px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--panel-muted) 82%, transparent 18%), transparent 34%),
+    var(--panel-strong);
+}
+
+.editor-placeholder__line {
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--panel-strong) 88%, transparent 12%) 0%,
+    color-mix(in srgb, var(--panel-muted) 82%, #ffffff 18%) 50%,
+    color-mix(in srgb, var(--panel-strong) 88%, transparent 12%) 100%
+  );
+  background-size: 220% 100%;
+  animation: shimmer 1.5s linear infinite;
+}
+
+.editor-placeholder__line--short {
+  width: 32%;
+}
+
+.editor-placeholder__line--medium {
+  width: 56%;
+}
+
+.panel-heading {
+  padding: 14px 16px;
+  background: color-mix(in srgb, var(--panel-muted) 88%, transparent 12%);
+  border-bottom: 1px solid var(--border);
+}
+
+.diagnostic-list {
+  padding: 14px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.diagnostic-panel--fixed {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: clamp(240px, 28vh, 320px);
+}
+
+.diagnostic-list--scrollable {
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.danger-card {
+  border-color: color-mix(in srgb, var(--danger) 42%, var(--border) 58%);
+}
+
+.status-bar {
+  justify-content: space-between;
+  color: var(--text-soft);
+  font-size: 13px;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (max-width: 1180px) {
+  .editor-grid,
+  .diagnostic-grid {
+    grid-template-columns: 1fr;
+  }
+}
